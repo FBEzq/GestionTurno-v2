@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de Turnos</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="wrapper">
+      <header class="top-banner">
+        <h1>Sistema de Turnos</h1>
+        <p>Controla la fila de clientes de forma clara y accesible.</p>
+      </header>
+
+      <section class="card input-module">
+        <h2>Registrar cliente</h2>
+        <label for="nombreCliente">Nombre del cliente</label>
+        <input
+          type="text"
+          id="nombreCliente"
+          placeholder="Escribe el nombre aquí"
+        />
+
+        <div class="button-group">
+          <button id="btnAnotar" type="button">Anotar</button>
+          <button id="btnAtender" type="button">Atender siguiente</button>
+          <button id="btnPausa" type="button">Pausar entrada</button>
+          <button id="btnReiniciar" type="button">Reiniciar día</button>
+        </div>
+      </section>
+
+      <section class="card display-module">
+        <div id="visor" class="status-card">
+          <h2>Atendiendo ahora</h2>
+          <p id="nombreAtendido">---</p>
+          <p id="contadorTurnos" class="turn-counter">0 turnos en espera</p>
+        </div>
+
+        <div id="seccionEspera" class="waitlist-card">
+          <h2>En espera</h2>
+          <ul id="listaEspera" aria-label="Lista de espera"></ul>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
